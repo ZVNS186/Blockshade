@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.0.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlockShade", "src\BlockShade\BlockShade.csproj", "{DEA60738-B6E6-47D8-91CA-92C0555699BE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DEA60738-B6E6-47D8-91CA-92C0555699BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEA60738-B6E6-47D8-91CA-92C0555699BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEA60738-B6E6-47D8-91CA-92C0555699BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEA60738-B6E6-47D8-91CA-92C0555699BE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20356F17-3597-42BC-9CE1-2F3638022CF5}
+	EndGlobalSection
+EndGlobal

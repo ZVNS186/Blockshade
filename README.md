@@ -4,6 +4,8 @@ A Visual Studio extension that shades nested code blocks, inspired by Blockman f
 Each multi-line `{ }`, `( )` and `[ ]` block gets a rounded box behind it. Every nesting depth has
 its own background and border colour, which you set as hex codes.
 
+![BlockShade in Visual Studio](docs/screenshot.jpg)
+
 Supports C# for now. JavaScript and TypeScript are planned next.
 
 ## Requirements

@@ -50,122 +50,122 @@ namespace BlockShade.Options
         [Category("Depth 01")]
         [DisplayName("Depth 1 background")]
         [Description("Fill colour for blocks nested 1 deep (outermost block). Hex: #RGB, #RRGGBB or #RRGGBBAA (alpha last, like CSS). Leave empty for no fill.")]
-        [DefaultValue("#1E2632")]
-        public string Depth01Background { get; set; } = "#1E2632";
+        [DefaultValue("#4C8DFF1F")]
+        public string Depth01Background { get; set; } = "#4C8DFF1F";
 
         [Category("Depth 01")]
         [DisplayName("Depth 1 border")]
         [Description("Border colour for blocks nested 1 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA. Leave empty for no border.")]
-        [DefaultValue("#2C3A4E")]
-        public string Depth01Border { get; set; } = "#2C3A4E";
+        [DefaultValue("#4C8DFF66")]
+        public string Depth01Border { get; set; } = "#4C8DFF66";
 
         [Category("Depth 02")]
         [DisplayName("Depth 2 background")]
         [Description("Fill colour for blocks nested 2 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA (alpha last, like CSS). Leave empty for no fill.")]
-        [DefaultValue("#1F2C27")]
-        public string Depth02Background { get; set; } = "#1F2C27";
+        [DefaultValue("#3CCB7F1F")]
+        public string Depth02Background { get; set; } = "#3CCB7F1F";
 
         [Category("Depth 02")]
         [DisplayName("Depth 2 border")]
         [Description("Border colour for blocks nested 2 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA. Leave empty for no border.")]
-        [DefaultValue("#2E4539")]
-        public string Depth02Border { get; set; } = "#2E4539";
+        [DefaultValue("#3CCB7F66")]
+        public string Depth02Border { get; set; } = "#3CCB7F66";
 
         [Category("Depth 03")]
         [DisplayName("Depth 3 background")]
         [Description("Fill colour for blocks nested 3 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA (alpha last, like CSS). Leave empty for no fill.")]
-        [DefaultValue("#2E2A1D")]
-        public string Depth03Background { get; set; } = "#2E2A1D";
+        [DefaultValue("#F5B83D1F")]
+        public string Depth03Background { get; set; } = "#F5B83D1F";
 
         [Category("Depth 03")]
         [DisplayName("Depth 3 border")]
         [Description("Border colour for blocks nested 3 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA. Leave empty for no border.")]
-        [DefaultValue("#4A432A")]
-        public string Depth03Border { get; set; } = "#4A432A";
+        [DefaultValue("#F5B83D66")]
+        public string Depth03Border { get; set; } = "#F5B83D66";
 
         [Category("Depth 04")]
         [DisplayName("Depth 4 background")]
         [Description("Fill colour for blocks nested 4 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA (alpha last, like CSS). Leave empty for no fill.")]
-        [DefaultValue("#2A2233")]
-        public string Depth04Background { get; set; } = "#2A2233";
+        [DefaultValue("#B47CFF1F")]
+        public string Depth04Background { get; set; } = "#B47CFF1F";
 
         [Category("Depth 04")]
         [DisplayName("Depth 4 border")]
         [Description("Border colour for blocks nested 4 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA. Leave empty for no border.")]
-        [DefaultValue("#42344F")]
-        public string Depth04Border { get; set; } = "#42344F";
+        [DefaultValue("#B47CFF66")]
+        public string Depth04Border { get; set; } = "#B47CFF66";
 
         [Category("Depth 05")]
         [DisplayName("Depth 5 background")]
         [Description("Fill colour for blocks nested 5 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA (alpha last, like CSS). Leave empty for no fill.")]
-        [DefaultValue("#301F27")]
-        public string Depth05Background { get; set; } = "#301F27";
+        [DefaultValue("#FF6B9A1F")]
+        public string Depth05Background { get; set; } = "#FF6B9A1F";
 
         [Category("Depth 05")]
         [DisplayName("Depth 5 border")]
         [Description("Border colour for blocks nested 5 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA. Leave empty for no border.")]
-        [DefaultValue("#4D2F3C")]
-        public string Depth05Border { get; set; } = "#4D2F3C";
+        [DefaultValue("#FF6B9A66")]
+        public string Depth05Border { get; set; } = "#FF6B9A66";
 
         [Category("Depth 06")]
         [DisplayName("Depth 6 background")]
         [Description("Fill colour for blocks nested 6 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA (alpha last, like CSS). Leave empty for no fill.")]
-        [DefaultValue("#1D2C2E")]
-        public string Depth06Background { get; set; } = "#1D2C2E";
+        [DefaultValue("#2EC4C41F")]
+        public string Depth06Background { get; set; } = "#2EC4C41F";
 
         [Category("Depth 06")]
         [DisplayName("Depth 6 border")]
         [Description("Border colour for blocks nested 6 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA. Leave empty for no border.")]
-        [DefaultValue("#2B4548")]
-        public string Depth06Border { get; set; } = "#2B4548";
+        [DefaultValue("#2EC4C466")]
+        public string Depth06Border { get; set; } = "#2EC4C466";
 
         [Category("Depth 07")]
         [DisplayName("Depth 7 background")]
         [Description("Fill colour for blocks nested 7 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA (alpha last, like CSS). Leave empty for no fill.")]
-        [DefaultValue("#2E241C")]
-        public string Depth07Background { get; set; } = "#2E241C";
+        [DefaultValue("#FF8A3D1F")]
+        public string Depth07Background { get; set; } = "#FF8A3D1F";
 
         [Category("Depth 07")]
         [DisplayName("Depth 7 border")]
         [Description("Border colour for blocks nested 7 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA. Leave empty for no border.")]
-        [DefaultValue("#4A3829")]
-        public string Depth07Border { get; set; } = "#4A3829";
+        [DefaultValue("#FF8A3D66")]
+        public string Depth07Border { get; set; } = "#FF8A3D66";
 
         [Category("Depth 08")]
         [DisplayName("Depth 8 background")]
         [Description("Fill colour for blocks nested 8 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA (alpha last, like CSS). Leave empty for no fill.")]
-        [DefaultValue("#22283A")]
-        public string Depth08Background { get; set; } = "#22283A";
+        [DefaultValue("#6B7BFF1F")]
+        public string Depth08Background { get; set; } = "#6B7BFF1F";
 
         [Category("Depth 08")]
         [DisplayName("Depth 8 border")]
         [Description("Border colour for blocks nested 8 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA. Leave empty for no border.")]
-        [DefaultValue("#343D5C")]
-        public string Depth08Border { get; set; } = "#343D5C";
+        [DefaultValue("#6B7BFF66")]
+        public string Depth08Border { get; set; } = "#6B7BFF66";
 
         [Category("Depth 09")]
         [DisplayName("Depth 9 background")]
         [Description("Fill colour for blocks nested 9 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA (alpha last, like CSS). Leave empty for no fill.")]
-        [DefaultValue("#262E1C")]
-        public string Depth09Background { get; set; } = "#262E1C";
+        [DefaultValue("#9ACD321F")]
+        public string Depth09Background { get; set; } = "#9ACD321F";
 
         [Category("Depth 09")]
         [DisplayName("Depth 9 border")]
         [Description("Border colour for blocks nested 9 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA. Leave empty for no border.")]
-        [DefaultValue("#3C4A2A")]
-        public string Depth09Border { get; set; } = "#3C4A2A";
+        [DefaultValue("#9ACD3266")]
+        public string Depth09Border { get; set; } = "#9ACD3266";
 
         [Category("Depth 10")]
         [DisplayName("Depth 10 background")]
         [Description("Fill colour for blocks nested 10 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA (alpha last, like CSS). Leave empty for no fill.")]
-        [DefaultValue("#301F1F")]
-        public string Depth10Background { get; set; } = "#301F1F";
+        [DefaultValue("#FF5C5C1F")]
+        public string Depth10Background { get; set; } = "#FF5C5C1F";
 
         [Category("Depth 10")]
         [DisplayName("Depth 10 border")]
         [Description("Border colour for blocks nested 10 deep. Hex: #RGB, #RRGGBB or #RRGGBBAA. Leave empty for no border.")]
-        [DefaultValue("#4D2F2F")]
-        public string Depth10Border { get; set; } = "#4D2F2F";
+        [DefaultValue("#FF5C5C66")]
+        public string Depth10Border { get; set; } = "#FF5C5C66";
 
         protected override void OnApply(PageApplyEventArgs e)
         {

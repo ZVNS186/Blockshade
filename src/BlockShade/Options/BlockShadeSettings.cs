@@ -45,16 +45,16 @@ namespace BlockShade.Options
 
         public static readonly IReadOnlyList<DepthColors> DefaultDepths = new[]
         {
-            new DepthColors("#1E2632", "#2C3A4E"), // 1 blue
-            new DepthColors("#1F2C27", "#2E4539"), // 2 green
-            new DepthColors("#2E2A1D", "#4A432A"), // 3 amber
-            new DepthColors("#2A2233", "#42344F"), // 4 purple
-            new DepthColors("#301F27", "#4D2F3C"), // 5 pink
-            new DepthColors("#1D2C2E", "#2B4548"), // 6 teal
-            new DepthColors("#2E241C", "#4A3829"), // 7 orange
-            new DepthColors("#22283A", "#343D5C"), // 8 indigo
-            new DepthColors("#262E1C", "#3C4A2A"), // 9 lime
-            new DepthColors("#301F1F", "#4D2F2F"), // 10 red
+            new DepthColors("#4C8DFF1F", "#4C8DFF66"), // 1 blue
+            new DepthColors("#3CCB7F1F", "#3CCB7F66"), // 2 green
+            new DepthColors("#F5B83D1F", "#F5B83D66"), // 3 amber
+            new DepthColors("#B47CFF1F", "#B47CFF66"), // 4 purple
+            new DepthColors("#FF6B9A1F", "#FF6B9A66"), // 5 pink
+            new DepthColors("#2EC4C41F", "#2EC4C466"), // 6 teal
+            new DepthColors("#FF8A3D1F", "#FF8A3D66"), // 7 orange
+            new DepthColors("#6B7BFF1F", "#6B7BFF66"), // 8 indigo
+            new DepthColors("#9ACD321F", "#9ACD3266"), // 9 lime
+            new DepthColors("#FF5C5C1F", "#FF5C5C66"), // 10 red
         };
 
         private static BlockShadeSettings _current = new BlockShadeSettings();
